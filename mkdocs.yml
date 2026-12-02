@@ -1,0 +1,6 @@
+site_name: nanavoice notes
+site_description: Notes on nanavoice, a free browser-based AI voice cloning studio.
+nav:
+  - Home: index.md
+theme:
+  name: readthedocs
